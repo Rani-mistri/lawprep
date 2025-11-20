@@ -1,0 +1,429 @@
+@media only screen and (min-width: 200px) and (max-width: 576px) {
+  .footerButton {
+    display: flex;
+  }
+  .niaimg {
+    width: 50px;
+    height: 50px;
+    top: 83%;
+    left: 80%;
+  }
+  .admin {
+    width: 187px;
+    border: 0px solid red;
+    padding: 16px;
+    height: 63px;
+    z-index: 9999999;
+    position: fixed;
+    left: 79px !important;
+    border-radius: 7px;
+    top: 80%;
+    font-size: 14px;
+    background: white;
+  }
+
+  .headLeft nav {
+    display: none;
+  }
+  .bannerSection #img1 {
+    display: none;
+  }
+  .bannerSection #img2 {
+    display: flex;
+  }
+
+  .bannerSection #img2 {
+    width: 100%;
+    height: 80%;
+  }
+  header {
+    padding: 7px 8px;
+  }
+  .headLeft {
+    gap: 20px;
+  }
+  .headLeft figure img {
+    width: 75px;
+  }
+  .headRight button:first-child {
+    display: none;
+  }
+
+  .headRight button:last-child {
+    padding: 7px;
+    margin: 20px 0px;
+    font-size: 10px;
+  }
+  .svg {
+    display: block;
+  }
+  .svgRight {
+    display: block;
+    font-size: 10px;
+    text-align: center;
+    font-weight: normal;
+    color: red;
+  }
+
+  .banner2 {
+    grid-template-columns: 100%;
+  }
+  .banner2Left {
+    padding: 0px 18px;
+  }
+  .banner2Left h3 {
+    font-size: 25px;
+    text-align: center;
+    line-height: 28px;
+    margin: 5px 0px;
+  }
+  .banner2Left > p {
+    font-size: 20px;
+    text-align: center;
+    line-height: 25px;
+  }
+  .bannerIteam {
+    grid-template-columns: 24% 75%;
+  }
+  .bannerBox1 figcaption h3 {
+    font-size: 12px;
+    color: black;
+    margin: -5px 0px;
+  }
+  .bannerBox1 {
+    padding: 13px;
+    text-align: center;
+    margin-bottom: 7px;
+    box-shadow: 0px 0px 1px 0px gray;
+  }
+  .banner2Right {
+    display: grid;
+    grid-template-columns: repeat(1, 2fr);
+    gap: 10px;
+    padding: 0px 10px;
+  }
+  .banner2Right .toppers:nth-child(even) {
+    display: none;
+  }
+  .toperOverlay {
+    height: 254px;
+  }
+
+  .clatOuter {
+    grid-template-columns: repeat(1, 1fr);
+    padding: 0px 10px;
+  }
+
+  .clatProgramMid {
+    padding: 0px;
+  }
+  .clatProgramMid h2 {
+    font-size: 22px;
+    line-height: 30px;
+    padding: 0px 19px;
+  }
+
+  .clatProgramMid h4 {
+    font-size: 13px;
+    line-height: 20px;
+    margin: 9px 9px;
+    letter-spacing: 0.25px;
+  }
+
+  .clatIteams figcaption h2 {
+    font-size: 20px;
+    line-height: 27px;
+    text-align: left;
+    color: black;
+    padding: 0px;
+  }
+  .clatIteams figcaption h4 {
+    font-size: 15px;
+  }
+
+  .scholarship {
+    padding: 30px 0;
+    background-image: linear-gradient(to top, red 65%, #fff 35%);
+  }
+
+  .scholarshipMid {
+    width: 90%;
+    left: 50%;
+    transform: translateX(-50%);
+    top: 0;
+  }
+
+  .scholarshipMid img {
+    width: 100%;
+    height: auto;
+  }
+  .imgContent {
+    bottom: -56px;
+    color: white;
+  }
+
+  .span {
+    font-size: 44px;
+  }
+
+  .redContent {
+    flex-direction: column;
+    padding: 50px 20px 0px 34px;
+    gap: 0px;
+  }
+  .redBtn {
+    margin-left: 0px;
+    padding: 0px;
+  }
+  .redContent h2 {
+    font-size: 44px;
+  }
+
+  .redBtn h4 {
+    font-size: 18px;
+    line-height: 25px;
+    margin: 15px 0px;
+  }
+
+  /* ---------preparationSection---------- */
+
+  .prepareOuter2 {
+    grid-template-columns: repeat(1, 1fr);
+    margin: 0px 10px;
+    gap: 10px;
+  }
+  .prepareIteam2 button {
+    display: none;
+  }
+  .prepareOuter1 {
+    grid-template-columns: 100%;
+    text-align: center;
+  }
+  .prepareIteam1 h2 {
+    font-size: 28px;
+  }
+
+  .patna {
+    grid-template-columns: 100%;
+  }
+  .patnaRight {
+    grid-template-columns: repeat(1, 1fr);
+    margin: 0px 10px;
+  }
+  .patnaLeft {
+    margin-top: 30px;
+    height: 350px;
+  }
+  .patnaText {
+    padding: 25px 17px;
+  }
+  .patnaText h2 {
+    font-size: 30px;
+    line-height: 35px;
+    margin: 10px 0px;
+  }
+  .patnaText p {
+    font-size: 17px;
+    line-height: 23px;
+  }
+
+  .patnaIteams:nth-child(n + 2) {
+    display: none;
+  }
+  .patnaIteams figcaption h4 {
+    font-size: 21px;
+    padding: 7px 50px;
+  }
+  /* -----------classToppers------------ */
+
+  .classToppersMid {
+    grid-template-columns: repeat(1, 2fr);
+    padding: 0px 10px;
+  }
+  .topperIteam {
+    padding: 0px;
+    text-align: center;
+  }
+  .topperIteam h3 {
+    font-size: 27px;
+    color: black;
+    margin: 10px 0px;
+  }
+  .topperIteam p {
+    padding: 0px;
+  }
+  .topperIteam1 {
+    grid-template-columns: repeat(1, 1fr);
+  }
+
+  .testiContainer {
+    grid-template-columns: 100%;
+    margin-bottom: 30px;
+  }
+  .testiImg {
+    height: 230px;
+  }
+  .testiIteams {
+    grid-template-columns: repeat(1, 1fr);
+  }
+  .sliderContentMid {
+    grid-template-columns: repeat(1, 1fr);
+  }
+  .sliderIteams {
+    padding: 20px;
+  }
+  .doublequtoes {
+    margin-left: 0px;
+  }
+  .sliderIteams p {
+    font-size: 15px;
+    line-height: 25px;
+  }
+  .studentsName h3,
+  .studentsName p {
+    font-size: 13px;
+  }
+  .testiText h2 {
+    font-size: 27px;
+    text-align: center;
+  }
+  .testiRight {
+    display: grid;
+    margin-right: 0px;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+  }
+  .testiText p {
+    text-align: center;
+  }
+  .testinomiaSection {
+    padding: 10px;
+  }
+  .sliderContainer {
+    padding: 0px 10px;
+  }
+  .testiImgText p {
+    font-size: 12px;
+    color: black;
+    font-weight: 700;
+    padding-bottom: 8px;
+  }
+  .testiImgText h3 {
+    font-size: 14px;
+  }
+  span {
+    font-size: 12px;
+  }
+  .redBannerSection {
+    width: 100%;
+    padding: 0px 0px;
+    background: url(images/newspaper.jpg);
+    margin: 30px 0px;
+  }
+  .redBannerMid {
+    padding: 35px 10px;
+  }
+  .redBannerMid h2 {
+    font-size: 26px;
+    line-height: 30px;
+  }
+  .redBannerMid p {
+    padding: 20px 7px;
+  }
+  .redOuter {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .questionText {
+    grid-template-columns: 100%;
+    gap: 5%;
+  }
+  .questionText h2 {
+    font-size: 22px;
+    line-height: 33px;
+    text-align: center;
+  }
+  .questionText p {
+    text-align: center;
+  }
+  .register {
+    left: 0px;
+    margin: 0px 10px;
+  }
+  .questionImg {
+    padding-bottom: 535px;
+  }
+  .for h1 {
+    font-size: 30px;
+  }
+  .for p {
+    padding: 6px 0px;
+    font-size: 17px;
+  }
+
+  .bookingText {
+    font-size: 27px;
+    top: 882px;
+    left: 36px;
+    color: black;
+  }
+  .questionsSection {
+    padding: 0px 10px;
+    background-image: linear-gradient(to top, pink 40%, #fff 60%);
+  }
+  .activityMid {
+    grid-template-columns: 100%;
+    padding: 30px 10px;
+  }
+  .activtiText {
+    top: 235px;
+    padding-right: 0px;
+  }
+  .activtiText h4 {
+    font-size: 20px;
+    font-weight: 700;
+  }
+  .activtiText p {
+    font-size: 12px;
+    line-height: 15px;
+    padding-top: 0px;
+  }
+  .activityRight {
+    grid-template-columns: 50% 50%;
+  }
+  .aitivitesImage img {
+    width: 100%;
+  }
+  .resourseOuter {
+    grid-template-columns: repeat(1, 1fr);
+  }
+  .freeResourse h2 {
+    font-size: 26px;
+  }
+  .freeResourse p {
+    font-size: 14px;
+    padding: 7px 0px;
+  }
+  .TelegramImage img {
+    padding: 0px 10px;
+  }
+  .freeResourse h4 {
+    font-size: 16px;
+    padding: 0px 0px;
+  }
+
+  /* --------footer-------- */
+  .footerMid {
+    grid-template-columns: 100%;
+    padding: 20px 10px;
+  }
+  .fo-ul {
+    display: flex;
+    gap: 21px;
+  }
+  .footerMiddle ul li {
+    line-height: 30px;
+  }
+  .footerMid p {
+    font-size: 14px;
+  }
+}
